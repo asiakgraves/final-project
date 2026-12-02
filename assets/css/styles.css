@@ -1,5 +1,150 @@
 /* styles.css */
-
 * {
-	font-family: Arial;
-}
+	font-family: "Irish Grover", system-ui;
+	font-weight: 400;
+	font-style: normal;
+  }
+  
+  
+  body {
+	margin: 0;
+  min-height: 100vh;
+	background-image: url(../img/playground.jpg);
+	background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  }
+
+  .intro {
+	padding-top: 15px;
+text-align: center;
+color: #AAF1F6;
+font-size: 46px;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #A75ECE;
+text-shadow: 2px 2px 2px  #2820b55e;
+  }
+
+.row {
+	display: flex;
+	justify-content: space-between;
+	width: 750px;
+	margin: 25px auto;
+  }
+  
+
+  .center {
+	justify-content: center;
+  }
+  
+  .btn {
+	background-color: #AAF1F6;
+	color: #ab2bef;
+	border: 2px solid #A75ECE;
+	font-family: 'Irish Grover', cursive;
+	font-size: 32px;
+	text-decoration: none;
+	text-shadow: 2px 2px 2px  #f66ad7dd;
+	text-align: center;
+	width: 210px;
+	padding: 10px 10px 10px;
+	border-radius: 5px;
+  }
+  
+  .home {
+	display: block;
+	position: static;
+	float: none;
+	margin: 100px auto 30px;
+	width: 210px;
+	padding: 10px 3px;
+	color: #e43bef;
+	font-family: 'Irish Grover', cursive;
+	font-size: 32px;
+	text-decoration: none;
+	text-align: center;
+	border-radius: 10px;
+	
+  }
+
+  .page-gyaru {
+	background-image: linear-gradient(rgba(92, 19, 110, 0.45), rgba(0, 0, 0, 0.557)), url("../img/gyaru.PNG");
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #c03873;
+color: #f6f6c5;
+font-size: 26px;
+text-shadow: 4px 4px 2px  #61025ecd;
+  }
+
+  .page-gothic {
+	background-image: linear-gradient(rgba(114, 7, 46, 0.455), rgba(0, 0, 0, 0.557)), url("../img/gothic.PNG");
+	padding-top: 15px;
+	text-align: center;
+	-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #b3113c;
+color: #fffffe;
+font-size: 26px;
+text-shadow: 4px 4px 2px  #4b0808;
+  }
+
+  .page-geeky {
+	background-image: linear-gradient(rgba(0, 0, 0, 0.317), rgba(36, 23, 122, 0.299)), url("../img/geeky.PNG");
+	padding-top: 15px;
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #760d0dd1;
+color: #ffd0d0;
+font-size: 26px;
+text-shadow: 4px 4px 2px  #2d0505d3;
+  }
+
+  .page-artistic {
+	background-image: linear-gradient(rgba(20, 27, 69, 0.154), rgba(76, 18, 72, 0.35)), url("../img/artistic.PNG");
+	padding-top: 15px;
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #8a1e99d1;
+color: #a2caf5;
+font-size: 24px;
+text-shadow: 4px 4px 2px  #300f5f;
+  }
+
+  .page-scene {
+	background-image: linear-gradient(rgba(184, 70, 70, 0.317), rgba(37, 23, 122, 0.506)), url("../img/scene.PNG");
+	padding-top: 15px;
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #3ddca5d1;
+color: #b3ff00;
+font-size: 24px;
+text-shadow: 4px 4px 2px  #0e3868;
+  }
+
+
+
+
+  .page-idk {
+	padding-top: 15px;
+	text-align: center;
+	color: #AAF1F6;
+	font-size: 26px;
+	-webkit-text-stroke-width: 1px;
+	-webkit-text-stroke-color: #A75ECE;
+	text-shadow: 2px 2px 2px  #2820b55e;
+  }
+
+  .page-about {
+	background-image: linear-gradient(rgba(71, 6, 42, 0.24), rgba(97, 6, 59, 0.321)),url("../img/me.PNG");
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #c03873;
+color: #f6f6c5;
+font-size: 20px;
+text-shadow: 4px 4px 2px  #61025ecd;
+  }
+
+  .idk {
+font-size: 35px;
+
+  }
