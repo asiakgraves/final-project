@@ -23,3 +23,20 @@ buttons.forEach((btn) => {
     }, 200);
   });
 });
+
+
+const bgMusic = document.getElementById("bg-music");
+
+if (bgMusic) {
+  bgMusic.volume = 0.35;
+
+  bgMusic.play().catch(() => {
+    document.addEventListener(
+      "click",
+      () => {
+        bgMusic.play();
+      },
+      { once: true }
+    );
+  });
+}
